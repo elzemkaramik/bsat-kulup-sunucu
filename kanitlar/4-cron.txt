@@ -1,0 +1,2 @@
+*/5 * * * * /root/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 root root 537 Dec 18 12:53 duyuru.sh
