@@ -1,0 +1,1 @@
+uid=1000(uye1) gid=1001(uye1) groups=1001(uye1),1000(kulup)
