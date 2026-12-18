@@ -1,0 +1,2 @@
+drwxrwsr-x 2 root kulup 4096 Dec 18 12:38 /srv/kulup
+kulup:x:1000:uye1,root
